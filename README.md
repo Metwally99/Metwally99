@@ -12,7 +12,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Metwally99/vesper-fintech"><img width="100%" src="https://raw.githubusercontent.com/Metwally99/vesper-fintech/main/assets/home.jpg" alt="Vesper trading and AI research platform"></a>
+      <a href="https://github.com/Metwally99/vesper-fintech"><img width="100%" src="https://raw.githubusercontent.com/Metwally99/vesper-fintech/main/assets/trade.jpg" alt="Vesper trading and AI research platform"></a>
       <h3><a href="https://github.com/Metwally99/vesper-fintech">Vesper</a></h3>
       <p>Financial education and hybrid AI research platform with paper trading, time-series forecasts, news sentiment, portfolio analytics and simulated banking.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>PyTorch</code></p>
@@ -28,13 +28,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Metwally99/iotblue-hr-system"><img width="100%" src="https://raw.githubusercontent.com/Metwally99/iotblue-hr-system/main/docs/images/bluepeople-overview.png" alt="IoTBlue workforce management interface"></a>
+      <a href="https://github.com/Metwally99/iotblue-hr-system"><img width="100%" src="https://raw.githubusercontent.com/Metwally99/iotblue-hr-system/main/docs/images/product-showcase.png" alt="IoTBlue workforce management interface"></a>
       <h3><a href="https://github.com/Metwally99/iotblue-hr-system">IoTBlue · bluePeople</a></h3>
       <p>Full-stack HR management system covering employee records, role-based access, attendance, leave and reporting.</p>
       <p><code>Go</code> <code>PostgreSQL</code> <code>React</code> <code>Docker</code></p>
       <a href="https://github.com/Metwally99/iotblue-hr-system"><b>Explore product and source →</b></a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Metwally99/pulsecore-case-study"><img width="100%" src="assets/pulsecore-workflow.svg" alt="PulseCore public workflow overview"></a>
       <h3><a href="https://github.com/Metwally99/pulsecore-case-study">PulseCore</a></h3>
       <p><b>AI Engineering Internship · GIG Insurance Egypt</b></p>
       <p>Regulatory document automation system for monitoring the Egyptian FRA portal, extracting structured information from scanned Arabic decrees, and validating data through human review.</p>
@@ -67,5 +68,7 @@ PulseCore automates regulatory document monitoring and structured information ex
 |---|---|---|
 | Python, PyTorch, scikit-learn, OpenCV | FastAPI, Flask, Go, Node.js, React, Next.js | SQL, PostgreSQL, SQLite, Git, Docker |
 | NumPy, pandas, SciPy | TypeScript, JavaScript, REST APIs | Analytics, visualization, testing |
+
+
 
 

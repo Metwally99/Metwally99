@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<defs><linearGradient id="b" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111b2f"/><stop offset="1" stop-color="#163751"/></linearGradient></defs>
+<rect width="1600" height="900" rx="22" fill="url(#b)"/>
+<text x="80" y="122" fill="#6ae2cd" font-family="Arial,sans-serif" font-size="31" font-weight="bold" letter-spacing="4">PULSECORE</text>
+<text x="80" y="222" fill="white" font-family="Arial,sans-serif" font-size="66" font-weight="bold">Regulatory document automation</text>
+<text x="80" y="290" fill="#afd1e4" font-family="Arial,sans-serif" font-size="35">Public workflow overview</text>
+<g fill="#1c4560" stroke="#72c8d4" stroke-width="3"><rect x="80" y="430" width="320" height="210" rx="20"/><rect x="452" y="430" width="320" height="210" rx="20"/><rect x="824" y="430" width="320" height="210" rx="20"/><rect x="1196" y="430" width="320" height="210" rx="20"/></g>
+<g stroke="#6ae2cd" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M409 535H442m-13-12 13 12-13 12"/><path d="M781 535H814m-13-12 13 12-13 12"/><path d="M1153 535H1186m-13-12 13 12-13 12"/></g>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#f6f9fc" font-size="37" font-weight="bold"><text x="240" y="523">Discover</text><text x="612" y="523">Extract</text><text x="984" y="523">Validate</text><text x="1356" y="523">Report</text></g>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#bfd6e4" font-size="24"><text x="240" y="573">FRA portal</text><text x="612" y="573">Arabic PDF &amp; AI</text><text x="984" y="573">Human review</text><text x="1356" y="573">Excel &amp; analytics</text></g>
+<text x="80" y="785" fill="#b9d3e4" font-family="Arial,sans-serif" font-size="32">AI engineering internship · Insurance regulatory reporting</text></svg>
