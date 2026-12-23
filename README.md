@@ -11,6 +11,25 @@
 
 <table>
   <tr>
+    <td valign="top">
+      <div align="center">
+        <a href="https://github.com/Metwally99/drone-detection-and-classification"><img width="150" src="https://raw.githubusercontent.com/Metwally99/drone-detection-and-classification/main/assets/horus-logo-metal.png" alt="HORUS metallic logo"></a>
+        <h3><a href="https://github.com/Metwally99/drone-detection-and-classification">HORUS — Drone Detection and Classification</a></h3>
+        <p><b>97.3% detector mAP@50 · 50 drone models · 83,483 annotated detection images</b></p>
+      </div>
+      <a href="https://github.com/Metwally99/drone-detection-and-classification"><img width="100%" src="https://raw.githubusercontent.com/Metwally99/drone-detection-and-classification/main/assets/detection-close.png" alt="HORUS drone detection and classification interface"></a>
+      <p>Computer vision research project combining drone recognition, video analysis, interactive visual analytics, and a 3D aircraft model library.</p>
+      <p><code>Computer Vision</code> <code>Deep Learning</code> <code>Python</code> <code>PyTorch</code></p>
+      <p>🔒 <b>Private source code</b> — sensitive project implementation.</p>
+      <p><a href="https://github.com/Metwally99/drone-detection-and-classification"><b>Explore project and results →</b></a> · <a href="https://github.com/Metwally99/drone-detection-and-classification/blob/main/media/HORUS-Demo.mp4"><b>Watch project demo →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Metwally99/vesper-fintech"><img width="100%" src="https://raw.githubusercontent.com/Metwally99/vesper-fintech/main/assets/trade.jpg" alt="Vesper trading and AI research platform"></a>
       <h3><a href="https://github.com/Metwally99/vesper-fintech">Vesper</a></h3>
@@ -68,6 +87,7 @@ PulseCore automates regulatory document monitoring and structured information ex
 |---|---|---|
 | Python, PyTorch, scikit-learn, OpenCV | FastAPI, Flask, Go, Node.js, React, Next.js | SQL, PostgreSQL, SQLite, Git, Docker |
 | NumPy, pandas, SciPy | TypeScript, JavaScript, REST APIs | Analytics, visualization, testing |
+
 
 
 
