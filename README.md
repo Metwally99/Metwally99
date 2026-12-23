@@ -1,54 +1,71 @@
-![Mahmoud Metwally — AI engineering, automation and backend](assets/profile-banner.svg)
+![Mahmoud Metwally — AI engineering and software systems](assets/profile-banner.svg)
 
-### AI engineering student · Builder of practical AI workflows
+<div align="center">
+  <b>AI Engineering Student · Galala University</b>
+  <p>Machine Learning · Full-Stack AI Applications · Data & Software Engineering</p>
+  <a href="https://www.linkedin.com/in/mahmoud-metwally-709221375">LinkedIn</a> ·
+  <a href="https://github.com/Metwally99?tab=repositories">Repositories</a>
+</div>
 
-I study AI Engineering at **Galala University**. My work brings together machine learning, LLM-powered automation, and backend development — from document extraction pipelines to applications that make data easier to use.
+## Featured projects
 
-[LinkedIn](https://www.linkedin.com/in/mahmoud-metwally-709221375) · [Explore my repositories](https://github.com/Metwally99?tab=repositories)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Metwally99/vesper-fintech"><img width="100%" src="https://raw.githubusercontent.com/Metwally99/vesper-fintech/main/assets/home.jpg" alt="Vesper trading and AI research platform"></a>
+      <h3><a href="https://github.com/Metwally99/vesper-fintech">Vesper</a></h3>
+      <p>Financial education and hybrid AI research platform with paper trading, time-series forecasts, news sentiment, portfolio analytics and simulated banking.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>PyTorch</code></p>
+      <a href="https://github.com/Metwally99/vesper-fintech"><b>Explore project and source →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Metwally99/studylab-statistics"><img width="100%" src="https://raw.githubusercontent.com/Metwally99/studylab-statistics/main/assets/bell-curves.png" alt="StudyLab interactive 3D statistical dashboard"></a>
+      <h3><a href="https://github.com/Metwally99/studylab-statistics">StudyLab</a></h3>
+      <p>Full-stack statistical computing workbench with a Python repeated-measures ANOVA engine, robustness diagnostics and interactive 3D data visualization.</p>
+      <p><code>Python</code> <code>SciPy</code> <code>Next.js</code> <code>ECharts</code></p>
+      <a href="https://github.com/Metwally99/studylab-statistics"><b>Explore full source →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Metwally99/iotblue-hr-system"><img width="100%" src="https://raw.githubusercontent.com/Metwally99/iotblue-hr-system/main/docs/images/bluepeople-overview.png" alt="IoTBlue workforce management interface"></a>
+      <h3><a href="https://github.com/Metwally99/iotblue-hr-system">IoTBlue · bluePeople</a></h3>
+      <p>Full-stack HR management system covering employee records, role-based access, attendance, leave and reporting.</p>
+      <p><code>Go</code> <code>PostgreSQL</code> <code>React</code> <code>Docker</code></p>
+      <a href="https://github.com/Metwally99/iotblue-hr-system"><b>Explore product and source →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Metwally99/pulsecore-case-study">PulseCore</a></h3>
+      <p><b>AI Engineering Internship · GIG Insurance Egypt</b></p>
+      <p>Regulatory document automation system for monitoring the Egyptian FRA portal, extracting structured information from scanned Arabic decrees, and validating data through human review.</p>
+      <p><code>Python</code> <code>Gemini Vision</code> <code>Flask</code> <code>SQLite</code></p>
+      <a href="https://github.com/Metwally99/pulsecore-case-study"><b>Read case study →</b></a>
+    </td>
+  </tr>
+</table>
 
----
+## Engineering experience
 
-## Selected work
+**EVAS — Backend Engineering Internship**  
+DocMind brings PDF ingestion, vector retrieval and streamed answers with source citations into a document assistant. Its stack includes React, Node.js, PostgreSQL and pgvector.
 
-### DocMind · Document question answering
-**Backend Engineering Internship · EVAS**
+**GIG Insurance Egypt — AI Engineering Internship**  
+PulseCore automates regulatory document monitoring and structured information extraction with validation, correction and human review.
 
-Built a document assistant with PDF ingestion, vector retrieval, and streamed answers with source citations. The application combines a React interface with a secured Node.js API and PostgreSQL with pgvector.
+## More projects
 
-`React` `Node.js` `PostgreSQL` `pgvector` `Docker`
+| Project | Focus |
+|---|---|
+| [Agentic-DB](https://github.com/Metwally99/agentic-db) | Conversational database access with LLM tool calling, read-only controls and staged changes |
+| [NexusTrade](https://github.com/Metwally99/nexustrade-kbs) | Knowledge-based trading system with rules and graph data |
+| [House Price ML](https://github.com/Metwally99/house-price-ml) | Neural-network regression with a Flask interface |
+| [SMS Spam Detection](https://github.com/Metwally99/nlp-sms-spam-detection) | NLP and TF-IDF classification |
 
-### [PulseCore · Regulatory document automation](https://github.com/Metwally99/pulsecore-case-study)
-**AI Engineering Internship · GIG Insurance Egypt**
+## Technical toolkit
 
-Built a workflow to monitor the Egyptian FRA portal and extract structured data from scanned Arabic insurance-broker decrees, with validation, correction, and human review.
+| AI & computing | Software engineering | Data & delivery |
+|---|---|---|
+| Python, PyTorch, scikit-learn, OpenCV | FastAPI, Flask, Go, Node.js, React, Next.js | SQL, PostgreSQL, SQLite, Git, Docker |
+| NumPy, pandas, SciPy | TypeScript, JavaScript, REST APIs | Analytics, visualization, testing |
 
-`Python` `Gemini Vision` `Flask` `SQLite` `Excel` · **[Read the case study →](https://github.com/Metwally99/pulsecore-case-study)**
-
-### [Agentic-DB · Conversational database assistant](https://github.com/Metwally99/agentic-db)
-**Team project**
-
-Contributed to an assistant that translates natural-language requests into database tool calls, with read-only controls and review of staged changes.
-
-`Python` `LLM tool calling` `SQL` `Flask` · **[Explore the repository →](https://github.com/Metwally99/agentic-db)**
-
-### [IoTBlue · HR management system](https://github.com/Metwally99/iotblue-hr-system)
-
-A full-stack system for employee, attendance, and leave management, combining a Go API, PostgreSQL, and a React frontend.
-
-`Go` `PostgreSQL` `React` `Docker` · **[Explore the repository →](https://github.com/Metwally99/iotblue-hr-system)**
-
-### More projects
-
-- **[NexusTrade](https://github.com/Metwally99/nexustrade-kbs)** — A knowledge-based trading system using rules, a graph database, and Flask.
-- **[House Price ML](https://github.com/Metwally99/house-price-ml)** — House-price prediction using neural networks and a Flask interface.
-- **[SMS Spam Detection](https://github.com/Metwally99/nlp-sms-spam-detection)** — Text preprocessing, TF-IDF features, and classification models.
-
----
-
-
-## Tools I work with
-
-**AI & data**  Python · PyTorch · scikit-learn · pandas · NumPy · OpenCV  
-**Applications**  JavaScript · React · Node.js · Express · Flask · Go  
-**Data & delivery**  SQL · PostgreSQL · SQLite · Git · Docker
 
